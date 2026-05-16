@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm --version)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(pnpm --version)",
+      "PowerShell(Set-Location D:\\\\projects\\\\framer; $job = Start-Job -ScriptBlock { Set-Location D:\\\\projects\\\\framer; pnpm run dev 2>&1 }; Start-Sleep -Seconds 15; Receive-Job $job; Stop-Job $job; Remove-Job $job)",
+      "PowerShell(Set-Location D:\\\\projects\\\\framer; $proc = Start-Process -FilePath \"npm\" -ArgumentList \"run\",\"dev\" -WorkingDirectory \"D:\\\\projects\\\\framer\" -PassThru -RedirectStandardOutput \"D:\\\\projects\\\\framer\\\\.dev-log.txt\" -RedirectStandardError \"D:\\\\projects\\\\framer\\\\.dev-err.txt\" -NoNewWindow; Start-Sleep -Seconds 18; Get-Content \"D:\\\\projects\\\\framer\\\\.dev-log.txt\" -ErrorAction SilentlyContinue; Get-Content \"D:\\\\projects\\\\framer\\\\.dev-err.txt\" -ErrorAction SilentlyContinue; $proc.Kill\\(\\); Remove-Item \".dev-log.txt\",\".dev-err.txt\" -Force -ErrorAction SilentlyContinue)",
+      "Bash(grep -rh \"https://framerusercontent.com/assets/\" \"D:/projects/framer/balaji-framer\" --include=\"*.html\" | grep -o \"https://framerusercontent\\\\.com/assets/[^ \\\\\"<>]*\" | sort -u > /tmp/urls.txt && wc -l /tmp/urls.txt)",
+      "Bash(cat)",
+      "Bash(chmod +x /tmp/process_urls.sh)",
+      "Bash(/tmp/process_urls.sh)",
+      "PowerShell(Set-Location D:\\\\projects\\\\framer; powershell -File scripts\\\\download-assets.ps1 2>&1)",
+      "Bash(Get-ChildItem -Path \"D:\\\\projects\\\\framer\\\\balaji-framer\\\\\" -Filter \"*.html\" | Select-Object Name)",
+      "Bash(npx tsc *)",
+      "PowerShell($content = Get-Content -Path \"D:\\\\projects\\\\framer\\\\balaji-framer\\\\page.html\" -Raw; $content | Select-String -Pattern \"Karnataka|Andhra|Tamil|Maharashtra|Madhya\" -AllMatches | ForEach-Object { $_.Matches } | Select-Object -ExpandProperty Value)",
+      "Bash(New-Item -ItemType Directory -Path \"D:\\\\projects\\\\framer\\\\app\\\\solutions\" -Force)",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Path \"D:\\\\projects\\\\framer\\\\app\\\\projects\" -Force)",
+      "Bash(New-Item -ItemType Directory -Path \"D:\\\\projects\\\\framer\\\\app\\\\projects\\\\[slug]\" -Force)",
+      "Bash(New-Item -ItemType Directory -Path \"D:\\\\projects\\\\framer\\\\app\\\\contact\" -Force)",
+      "Bash(New-Item -ItemType Directory -Path \"D:\\\\projects\\\\framer\\\\app\\\\api\\\\contact\" -Force)",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(npx eslint *)"
+    ]
+  }
+}
