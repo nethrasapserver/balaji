@@ -1,28 +1,21 @@
 import type { Metadata } from 'next';
 
-import BlogSection from '@/components/sections/BlogSection';
-import CtaSection from '@/components/sections/CtaSection';
-import HeroSection from '@/components/sections/HeroSection';
+import BuildCtaSection from '@/components/sections/BuildCtaSection';
+import ProjectsGridSection from '@/components/sections/ProjectsGridSection';
+import ProjectsHeroSection from '@/components/sections/ProjectsHeroSection';
 
 export const metadata: Metadata = {
-  title: 'Projects',
+  title: 'Completed Renewable Projects',
   description:
-    'Browse our portfolio of large-scale wind and solar EPC projects delivered across India, including WEG 4.2 MW, Regen Powertech, Gamesa, and ReNew Power developments.',
+    'View our successfully delivered wind and solar projects with strong engineering, reliable construction, and multi-state execution.',
 };
 
 export default function ProjectsPage() {
   return (
     <>
-      <HeroSection
-        heading="Key Projects & Achievements"
-        subtitle="Delivering large-scale wind and solar projects with engineering precision and reliable execution across India."
-        ctaHref="/contact"
-        ctaLabel="Work With Us"
-        bgSrc="/images/cta-4.jpg"
-        compact
-      />
-      <BlogSection />
-      <CtaSection />
+      <ProjectsHeroSection />
+      <ProjectsGridSection />
+      <BuildCtaSection />
     </>
   );
 }

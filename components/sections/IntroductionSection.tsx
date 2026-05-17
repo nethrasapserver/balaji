@@ -8,7 +8,7 @@ import SectionWrapper from '@/components/ui/SectionWrapper';
 
 export default function IntroductionSection() {
   return (
-    <SectionWrapper id="Introduction" className="py-12 desktop:py-16">
+    <SectionWrapper id="Introduction" className="py-12 desktop:py-24">
       {/* Desktop: 3-column bento grid */}
       <div className="hidden desktop:grid desktop:grid-cols-3 desktop:gap-4">
         {/* Col 1 — large wind card */}

@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
-import CtaSection from '@/components/sections/CtaSection';
-import HeroSection from '@/components/sections/HeroSection';
-import ProjectDetailSection from '@/components/sections/ProjectDetailSection';
-import ResourcesSection from '@/components/sections/ResourcesSection';
-import { getProjectBySlug,PROJECTS } from '@/lib/projects';
+import BuildCtaSection from '@/components/sections/BuildCtaSection';
+import ProjectDetailHero from '@/components/sections/ProjectDetailHero';
+import RelatedProjectsSection from '@/components/sections/RelatedProjectsSection';
+import { getProjectBySlug, PROJECTS } from '@/lib/projects';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -35,16 +34,9 @@ export default async function ProjectDetailPage({ params }: Props) {
 
   return (
     <>
-      <HeroSection
-        heading={project.title}
-        subtitle={`${project.category} — ${project.date}`}
-        showCta={false}
-        bgSrc={project.image}
-        compact
-      />
-      <ProjectDetailSection project={project} />
-      <ResourcesSection limit={3} excludeSlug={slug} showViewAll={false} />
-      <CtaSection />
+      <ProjectDetailHero project={project} />
+      <RelatedProjectsSection excludeSlug={slug} limit={3} />
+      <BuildCtaSection />
     </>
   );
 }

@@ -1,39 +1,27 @@
 import type { Metadata } from 'next';
 
-import BenefitSection from '@/components/sections/BenefitSection';
-import CtaMiddleSection from '@/components/sections/CtaMiddleSection';
-import CtaSection from '@/components/sections/CtaSection';
-import CustomerSection from '@/components/sections/CustomerSection';
-import FaqSection from '@/components/sections/FaqSection';
-import HeroSection from '@/components/sections/HeroSection';
-import OptionSection from '@/components/sections/OptionSection';
+import AchievementsListSection from '@/components/sections/AchievementsListSection';
+import BuildCtaSection from '@/components/sections/BuildCtaSection';
+import FounderStatsSection from '@/components/sections/FounderStatsSection';
+import ProcessSection from '@/components/sections/ProcessSection';
+import SolutionsHeroSection from '@/components/sections/SolutionsHeroSection';
+import WindSolarSolutionsSection from '@/components/sections/WindSolarSolutionsSection';
 
 export const metadata: Metadata = {
-  title: 'Solutions',
+  title: 'Renewable Energy Solutions',
   description:
-    'Explore Balaji & Co wind and solar EPC solutions — end-to-end services from site selection and government approvals to civil foundations and commissioning.',
+    'Explore our wind and solar EPC services, including foundations, electrical works, land development, logistics, and project execution.',
 };
 
 export default function SolutionsPage() {
   return (
     <>
-      <HeroSection
-        heading="Complete Wind & Solar EPC Solutions"
-        subtitle="We deliver complete engineering, civil, and electrical execution for utility-scale renewable projects, ensuring safe, reliable, and timely delivery across India."
-        ctaHref="/contact"
-        ctaLabel="Contact Our Team"
-        bgSrc="/images/cta-2.jpg"
-      />
-      <OptionSection />
-      <CtaMiddleSection />
-      <CustomerSection />
-      <BenefitSection />
-      <FaqSection />
-      <CtaSection
-        heading="Ready to start your renewable energy project with us?"
-        ctaLabel="Contact Our Team"
-        bgSrc="/images/cta-3.webp"
-      />
+      <SolutionsHeroSection />
+      <WindSolarSolutionsSection />
+      <FounderStatsSection />
+      <AchievementsListSection />
+      <ProcessSection />
+      <BuildCtaSection />
     </>
   );
 }

@@ -36,7 +36,11 @@ export default function HeroSection({
   return (
     <section
       id="hero-section"
-      className={`relative flex w-full flex-col items-center justify-end overflow-hidden ${compact ? 'min-h-[45vh] pb-16' : 'min-h-screen pb-20'}`}
+      className={`relative flex w-full flex-col items-center justify-end overflow-hidden ${
+        compact
+          ? 'min-h-[55vh] mobile:min-h-[60vh] pb-12 desktop:pb-16'
+          : 'min-h-[90vh] mobile:min-h-[85vh] desktop:min-h-screen pb-16 desktop:pb-20'
+      }`}
       aria-label="Hero"
     >
       {/* Background image — A1, brightness-[0.7] = 30% darker */}
@@ -57,7 +61,7 @@ export default function HeroSection({
       </FadeInScale>
 
       {/* Content */}
-      <div className="relative z-20 mx-auto w-full max-w-container px-6 desktop:px-8">
+      <div className="relative z-20 mx-auto w-full max-w-container px-4 desktop:px-8 pt-24">
         {compact ? (
           /* Compact (inner pages): single column, left-aligned */
           <div className="flex flex-col gap-6 max-w-xl">
@@ -83,7 +87,7 @@ export default function HeroSection({
           </div>
         ) : (
           /* Full hero: all content centred */
-          <div className="flex flex-col items-center gap-8 text-center">
+          <div className="flex flex-col items-center gap-6 desktop:gap-8 text-center">
             <BlurInWords
               text={heading}
               as="h1"
@@ -93,7 +97,7 @@ export default function HeroSection({
             />
             {showCta && (
               <FadeInUpDelayed>
-                <div className="flex flex-col items-center gap-4 max-w-xl">
+                <div className="flex flex-col items-center gap-4 max-w-xl w-full">
                   <p className="type-body-lg text-white/80">{subtitle}</p>
                   <Button variant="primary-white" href={ctaHref}>
                     {ctaLabel}

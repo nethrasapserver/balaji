@@ -18,7 +18,7 @@ export default function SectionWrapper({
   return (
     <Tag id={id} className={`w-full ${className}`}>
       {contained ? (
-        <div className="mx-auto w-full max-w-container px-6 desktop:px-8">{children}</div>
+        <div className="mx-auto w-full max-w-container px-4 tablet:px-6 desktop:px-8">{children}</div>
       ) : (
         children
       )}

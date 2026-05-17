@@ -84,15 +84,15 @@ export default function CertificationTabs({ tabs, intervalMs = 5000 }: Certifica
         </AnimatePresence>
       </div>
 
-      {/* Tab indicators below image */}
-      <div className="grid grid-cols-3 mt-10">
+      {/* Tab indicators below image — stack on mobile, 3-col on tablet+ */}
+      <div className="grid grid-cols-1 gap-4 tablet:grid-cols-3 tablet:gap-0 mt-8 desktop:mt-10">
         {tabs.map((tab, i) => {
           const isActive = active === i;
           return (
             <button
               key={i}
               onClick={() => handleSelect(i)}
-              className="flex flex-col items-start gap-4 text-left focus-visible:outline-none"
+              className="flex flex-col items-start gap-3 desktop:gap-4 text-left min-h-[48px] py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm"
               aria-pressed={isActive}
             >
               {/* Progress line */}
@@ -107,7 +107,7 @@ export default function CertificationTabs({ tabs, intervalMs = 5000 }: Certifica
               </div>
               {/* Cert name */}
               <span
-                className={`type-h3 font-medium transition-colors duration-300 ${
+                className={`type-h4 desktop:type-h3 font-medium transition-colors duration-300 ${
                   isActive ? 'text-text' : 'text-text-muted'
                 }`}
               >

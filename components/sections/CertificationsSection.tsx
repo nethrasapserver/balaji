@@ -15,7 +15,7 @@ export default function CertificationsSection() {
   }));
 
   return (
-    <SectionWrapper id="certifications-section" className="py-24 desktop:py-32">
+    <SectionWrapper id="certifications-section" className="py-12 desktop:py-24">
       <div className="flex flex-col gap-12">
 
         {/* Header — 2 column */}

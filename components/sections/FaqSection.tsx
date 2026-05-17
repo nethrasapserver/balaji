@@ -1,22 +1,19 @@
 import BlurInWords from '@/components/motion/BlurInWords';
 import ParagraphBlurIn from '@/components/motion/ParagraphBlurIn';
 import ScrollFadeUp from '@/components/motion/ScrollFadeUp';
+import BarLabel from '@/components/ui/BarLabel';
 import FaqAccordion from '@/components/ui/FaqAccordion';
 import SectionWrapper from '@/components/ui/SectionWrapper';
 import { FAQS } from '@/lib/faqs';
 
 export default function FaqSection() {
   return (
-    <SectionWrapper id="faq-section" className="py-24 desktop:py-32">
-      <div className="flex flex-col gap-12 desktop:flex-row desktop:items-start desktop:gap-20">
-
+    <SectionWrapper id="faq-section" className="py-12 desktop:py-24">
+      <div className="flex flex-col gap-12 desktop:flex-row desktop:items-start desktop:gap-[100px]">
         {/* Left — eyebrow + heading + subtitle */}
         <div className="flex flex-col gap-5 desktop:w-[38%] desktop:flex-shrink-0">
           <ScrollFadeUp>
-            <span className="flex items-center gap-2 type-label text-text-muted">
-              <span aria-hidden="true">—</span>
-              Help Center
-            </span>
+            <BarLabel>Help Center</BarLabel>
           </ScrollFadeUp>
 
           <BlurInWords
@@ -26,7 +23,10 @@ export default function FaqSection() {
             stagger={0.05}
           />
 
-          <ParagraphBlurIn className="type-body text-text-muted" delay={0.2}>
+          <ParagraphBlurIn
+            className="font-inter text-text-muted text-[15px] leading-[1.6em] opacity-80"
+            delay={0.2}
+          >
             Browse answers to frequently asked questions about Balaji &amp; Co solutions.
           </ParagraphBlurIn>
         </div>
@@ -37,7 +37,6 @@ export default function FaqSection() {
             <FaqAccordion items={FAQS} />
           </ScrollFadeUp>
         </div>
-
       </div>
     </SectionWrapper>
   );

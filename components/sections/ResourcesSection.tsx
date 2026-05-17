@@ -21,7 +21,7 @@ export default function ResourcesSection({
   const projects = PROJECTS.filter((p) => p.slug !== excludeSlug).slice(0, limit ?? 3);
 
   return (
-    <SectionWrapper id="resources-section" className="py-24 desktop:py-32">
+    <SectionWrapper id="resources-section" className="py-12 desktop:py-24">
       <div className="flex flex-col gap-12">
 
         {/* Header — left: eyebrow + heading | right: subtitle + CTA */}

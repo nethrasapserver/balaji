@@ -18,7 +18,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const { name, email, phone, subject, message } = result.data;
+  const { name, email, companyName, message } = result.data;
 
   if (process.env.RESEND_API_KEY) {
     // Production path: send via Resend (install `resend` package and uncomment)
@@ -27,8 +27,8 @@ export async function POST(request: Request) {
     // await resend.emails.send({
     //   from: 'noreply@balaji-co.com',
     //   to: 'hello@balaji-co.com',
-    //   subject: `Contact form: ${subject ?? name}`,
-    //   text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone ?? 'n/a'}\n\n${message}`,
+    //   subject: `Contact form from ${name} (${companyName})`,
+    //   text: `Name: ${name}\nEmail: ${email}\nCompany: ${companyName}\n\n${message}`,
     // });
     console.log('[contact] RESEND_API_KEY set — wire Resend import to send email');
   }
@@ -37,8 +37,7 @@ export async function POST(request: Request) {
   console.log('[contact] Submission received:', {
     name,
     email,
-    phone: phone ?? 'n/a',
-    subject: subject ?? 'n/a',
+    companyName,
     message,
   });
 

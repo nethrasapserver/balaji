@@ -12,6 +12,11 @@ const nextConfig = {
         hostname: 'framerusercontent.com',
         pathname: '/assets/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'framerusercontent.com',
+        pathname: '/images/**',
+      },
     ],
   },
 };

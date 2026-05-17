@@ -23,8 +23,8 @@ const WHO_SERVICES = [
 
 export default function WhoSection() {
   return (
-    <SectionWrapper id="who-section" className="pt-24 pb-12 desktop:pt-32 desktop:pb-16">
-      <div className="flex flex-col gap-16 tablet:flex-row tablet:items-start tablet:gap-12 desktop:flex-row desktop:items-start desktop:gap-20">
+    <SectionWrapper id="who-section" className="py-12 desktop:py-24">
+      <div className="flex flex-col gap-12 tablet:flex-row tablet:items-start tablet:gap-12 desktop:flex-row desktop:items-start desktop:gap-20">
         {/* Left — eyebrow + heading + body + CTA */}
         <div className="flex flex-col gap-6 tablet:max-w-sm desktop:max-w-md">
           <ScrollFadeUp>

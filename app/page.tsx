@@ -1,5 +1,6 @@
 import AboutSection from '@/components/sections/AboutSection';
 import BenefitSection from '@/components/sections/BenefitSection';
+import BuildCtaSection from '@/components/sections/BuildCtaSection';
 import CertificationsSection from '@/components/sections/CertificationsSection';
 import FactSection from '@/components/sections/FactSection';
 import FaqSection from '@/components/sections/FaqSection';
@@ -20,6 +21,7 @@ export default function HomePage() {
       <AboutSection />
       <FaqSection />
       <CertificationsSection />
+      <BuildCtaSection />
     </>
   );
 }

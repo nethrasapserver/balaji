@@ -25,7 +25,7 @@ const VALUES = [
 
 export default function BenefitSection() {
   return (
-    <SectionWrapper id="benefit-section" className="py-24 desktop:py-32">
+    <SectionWrapper id="benefit-section" className="py-12 desktop:py-24">
       <div className="flex flex-col gap-12 desktop:flex-row desktop:items-stretch desktop:gap-16">
 
         {/* Left — tall image */}

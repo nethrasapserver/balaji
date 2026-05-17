@@ -84,6 +84,13 @@ const jsonLd = {
   sameAs: ['https://x.com', 'https://www.linkedin.com', 'https://youtube.com'],
 };
 
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover' as const,
+  themeColor: '#606c38',
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://balaji-co.com'),
   title: {
@@ -127,8 +134,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="font-sans">
         <MotionConfig reducedMotion="user">
-          <Navigation variant="light" />
-          <main>{children}</main>
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-text focus:px-4 focus:py-3 focus:rounded-md focus:shadow-lg focus:ring-2 focus:ring-primary"
+          >
+            Skip to content
+          </a>
+          <Navigation />
+          <main id="main-content">{children}</main>
           <Footer />
         </MotionConfig>
       </body>

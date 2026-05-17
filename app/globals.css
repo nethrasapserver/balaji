@@ -37,9 +37,30 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+html {
+  /* Prevent iOS landscape text auto-zoom */
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
   color: var(--color-text);
   background: var(--color-white);
+  /* Guard against any descendant element accidentally inducing horizontal scroll */
+  overflow-x: hidden;
+  /* Better mobile font rendering + base size for inputs (prevents iOS auto-zoom) */
+  font-size: 16px;
+}
+
+/* Respect prefers-reduced-motion across all components */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* ─── Typography utilities (@layer components) ─── */

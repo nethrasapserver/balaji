@@ -10,7 +10,7 @@ export default function AboutSection() {
   return (
     <section
       id="about-section"
-      className="relative flex min-h-[90vh] flex-col justify-between overflow-hidden py-16 desktop:py-20"
+      className="relative flex min-h-[70vh] desktop:min-h-[90vh] flex-col justify-between overflow-hidden gap-12 py-16 desktop:gap-0 desktop:py-20"
       aria-label="About Us"
     >
       {/* Background image */}
@@ -28,7 +28,7 @@ export default function AboutSection() {
       <div className="absolute inset-0 z-10 bg-black/50" />
 
       {/* Top-left — eyebrow + heading */}
-      <div className="relative z-20 mx-auto w-full max-w-container px-6 desktop:px-8">
+      <div className="relative z-20 mx-auto w-full max-w-container px-4 desktop:px-8">
         <div className="flex flex-col gap-5 max-w-2xl">
           <ScrollFadeUp>
             <span className="flex items-center gap-2 type-label text-white/70">
@@ -48,10 +48,10 @@ export default function AboutSection() {
       </div>
 
       {/* Bottom-right — olive content card */}
-      <div className="relative z-20 mx-auto w-full max-w-container px-6 desktop:px-8">
+      <div className="relative z-20 mx-auto w-full max-w-container px-4 desktop:px-8">
         <div className="flex justify-end">
           <ScrollFadeUp delay={0.2} className="w-full desktop:max-w-[52%]">
-            <div className="bg-[#606c38] p-8 desktop:p-10 flex flex-col gap-6">
+            <div className="bg-[#606c38] p-6 desktop:p-10 flex flex-col gap-5 desktop:gap-6">
               <p className="type-body text-white/90 leading-relaxed">
                 Balaji &amp; Co has been operating as civil contractors since 2005, with strong
                 expertise in Wind Turbine Generator (WTG) construction across India. We have
